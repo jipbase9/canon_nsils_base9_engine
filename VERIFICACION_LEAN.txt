@@ -1,0 +1,550 @@
+﻿ÔÜá [6370/6518] Replayed CanonBase9.MilenioPoincare
+warning: CanonBase9\MilenioPoincare.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MilenioPoincare.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6371/6518] Replayed CanonBase9.MilenioRiemann
+warning: CanonBase9\MilenioRiemann.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MilenioRiemann.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6372/6518] Replayed CanonBase9.MilenioNavierStokes
+warning: CanonBase9\MilenioNavierStokes.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MilenioNavierStokes.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6373/6518] Replayed CanonBase9.Audio
+warning: CanonBase9\Audio.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Audio.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6374/6518] Ran CanonBase9.Audio:irArts
+warning: CanonBase9\Audio.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Audio.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6375/6518] Replayed CanonBase9.CodecAudio
+warning: CanonBase9\CodecAudio.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\CodecAudio.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6376/6518] Ran CanonBase9.CodecAudio:irArts
+warning: CanonBase9\CodecAudio.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\CodecAudio.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6377/6518] Replayed CanonBase9.Basic
+warning: CanonBase9\Basic.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6378/6518] Ran CanonBase9.Basic:irArts
+warning: CanonBase9\Basic.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6379/6518] Replayed CanonBase9.Fisica
+warning: CanonBase9\Fisica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Fisica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6380/6518] Ran CanonBase9.Fisica:irArts
+warning: CanonBase9\Fisica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Fisica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6381/6518] Replayed CanonBase9.Cuantica
+warning: CanonBase9\Cuantica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Cuantica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6382/6518] Ran CanonBase9.Cuantica:irArts
+warning: CanonBase9\Cuantica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Cuantica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6383/6518] Replayed CanonBase9.Grafo
+warning: CanonBase9\Grafo.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Grafo.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6384/6518] Ran CanonBase9.Grafo:irArts
+warning: CanonBase9\Grafo.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Grafo.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6385/6518] Replayed CanonBase9.GrafoCanon
+warning: CanonBase9\GrafoCanon.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\GrafoCanon.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6386/6518] Ran CanonBase9.GrafoCanon:irArts
+warning: CanonBase9\GrafoCanon.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\GrafoCanon.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6387/6518] Replayed CanonBase9.TeoriaNumeros
+warning: CanonBase9\TeoriaNumeros.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaNumeros.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6388/6518] Ran CanonBase9.TeoriaNumeros:irArts
+warning: CanonBase9\TeoriaNumeros.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaNumeros.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6389/6518] Replayed CanonBase9.Calculo
+warning: CanonBase9\Calculo.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Calculo.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6390/6518] Ran CanonBase9.Calculo:irArts
+warning: CanonBase9\Calculo.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Calculo.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6391/6518] Replayed CanonBase9.Automatizacion
+warning: CanonBase9\Automatizacion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Automatizacion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6392/6518] Ran CanonBase9.Automatizacion:irArts
+warning: CanonBase9\Automatizacion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Automatizacion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6393/6518] Replayed CanonBase9.ComputacionCuantica
+warning: CanonBase9\ComputacionCuantica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\ComputacionCuantica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6394/6518] Ran CanonBase9.ComputacionCuantica:irArts
+warning: CanonBase9\ComputacionCuantica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\ComputacionCuantica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6395/6518] Replayed CanonBase9.ControlAutomatico
+warning: CanonBase9\ControlAutomatico.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\ControlAutomatico.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6396/6518] Ran CanonBase9.ControlAutomatico:irArts
+warning: CanonBase9\ControlAutomatico.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\ControlAutomatico.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6397/6518] Replayed CanonBase9.TensorTorsion
+warning: CanonBase9\TensorTorsion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TensorTorsion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6398/6518] Ran CanonBase9.TensorTorsion:irArts
+warning: CanonBase9\TensorTorsion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TensorTorsion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6399/6518] Replayed CanonBase9.AlgebraHelicoidal
+warning: CanonBase9\AlgebraHelicoidal.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\AlgebraHelicoidal.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6400/6518] Ran CanonBase9.AlgebraHelicoidal:irArts
+warning: CanonBase9\AlgebraHelicoidal.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\AlgebraHelicoidal.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6401/6518] Replayed CanonBase9.AlgebraAbstracta
+warning: CanonBase9\AlgebraAbstracta.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\AlgebraAbstracta.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6402/6518] Ran CanonBase9.AlgebraAbstracta:irArts
+warning: CanonBase9\AlgebraAbstracta.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\AlgebraAbstracta.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6403/6518] Replayed CanonBase9.AlgebraLineal
+warning: CanonBase9\AlgebraLineal.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\AlgebraLineal.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6404/6518] Ran CanonBase9.AlgebraLineal:irArts
+warning: CanonBase9\AlgebraLineal.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\AlgebraLineal.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6405/6518] Replayed CanonBase9.Algoritmos
+warning: CanonBase9\Algoritmos.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Algoritmos.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6406/6518] Ran CanonBase9.Algoritmos:irArts
+warning: CanonBase9\Algoritmos.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Algoritmos.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6407/6518] Replayed CanonBase9.AnalisisComplejo
+warning: CanonBase9\AnalisisComplejo.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\AnalisisComplejo.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6408/6518] Ran CanonBase9.AnalisisComplejo:irArts
+warning: CanonBase9\AnalisisComplejo.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\AnalisisComplejo.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6409/6518] Replayed CanonBase9.Colores
+warning: CanonBase9\Colores.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Colores.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6410/6518] Ran CanonBase9.Colores:irArts
+warning: CanonBase9\Colores.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Colores.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6411/6518] Replayed CanonBase9.Cosmologia
+warning: CanonBase9\Cosmologia.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Cosmologia.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6412/6518] Ran CanonBase9.Cosmologia:irArts
+warning: CanonBase9\Cosmologia.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Cosmologia.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6413/6518] Replayed CanonBase9.Criptografia
+warning: CanonBase9\Criptografia.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Criptografia.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6414/6518] Ran CanonBase9.Criptografia:irArts
+warning: CanonBase9\Criptografia.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Criptografia.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6415/6518] Replayed CanonBase9.Dualidad
+warning: CanonBase9\Dualidad.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Dualidad.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6416/6518] Ran CanonBase9.Dualidad:irArts
+warning: CanonBase9\Dualidad.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Dualidad.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6417/6518] Replayed CanonBase9.DinamicaFluidos
+warning: CanonBase9\DinamicaFluidos.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\DinamicaFluidos.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6418/6518] Ran CanonBase9.DinamicaFluidos:irArts
+warning: CanonBase9\DinamicaFluidos.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\DinamicaFluidos.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6419/6518] Replayed CanonBase9.Electronica
+warning: CanonBase9\Electronica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Electronica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6420/6518] Ran CanonBase9.Electronica:irArts
+warning: CanonBase9\Electronica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Electronica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6421/6518] Replayed CanonBase9.Electromagnetismo
+warning: CanonBase9\Electromagnetismo.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Electromagnetismo.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6422/6518] Ran CanonBase9.Electromagnetismo:irArts
+warning: CanonBase9\Electromagnetismo.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Electromagnetismo.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6423/6518] Replayed CanonBase9.EcuacionesParciales
+warning: CanonBase9\EcuacionesParciales.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\EcuacionesParciales.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6424/6518] Ran CanonBase9.EcuacionesParciales:irArts
+warning: CanonBase9\EcuacionesParciales.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\EcuacionesParciales.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6425/6518] Replayed CanonBase9.EcuacionesDiferenciales
+warning: CanonBase9\EcuacionesDiferenciales.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\EcuacionesDiferenciales.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6426/6518] Ran CanonBase9.EcuacionesDiferenciales:irArts
+warning: CanonBase9\EcuacionesDiferenciales.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\EcuacionesDiferenciales.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6427/6518] Replayed CanonBase9.Energia
+warning: CanonBase9\Energia.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Energia.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6428/6518] Ran CanonBase9.Energia:irArts
+warning: CanonBase9\Energia.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Energia.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6429/6518] Replayed CanonBase9.Estadistica
+warning: CanonBase9\Estadistica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Estadistica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6430/6518] Ran CanonBase9.Estadistica:irArts
+warning: CanonBase9\Estadistica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Estadistica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6431/6518] Replayed CanonBase9.Fibonacci
+warning: CanonBase9\Fibonacci.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Fibonacci.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6432/6518] Ran CanonBase9.Fibonacci:irArts
+warning: CanonBase9\Fibonacci.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Fibonacci.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6433/6518] Replayed CanonBase9.Finanzas
+warning: CanonBase9\Finanzas.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Finanzas.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6434/6518] Ran CanonBase9.Finanzas:irArts
+warning: CanonBase9\Finanzas.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Finanzas.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6435/6518] Replayed CanonBase9.Frecuencia
+warning: CanonBase9\Frecuencia.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Frecuencia.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6436/6518] Ran CanonBase9.Frecuencia:irArts
+warning: CanonBase9\Frecuencia.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Frecuencia.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6437/6518] Replayed CanonBase9.Geofisica
+warning: CanonBase9\Geofisica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Geofisica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9/Geofisica.lean:47:32: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ÔÜá [6438/6518] Ran CanonBase9.Geofisica:irArts
+warning: CanonBase9\Geofisica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Geofisica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6439/6518] Replayed CanonBase9.Geometria
+warning: CanonBase9\Geometria.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Geometria.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6440/6518] Ran CanonBase9.Geometria:irArts
+warning: CanonBase9\Geometria.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Geometria.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6441/6518] Replayed CanonBase9.GeometriaAlgebraica
+warning: CanonBase9\GeometriaAlgebraica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\GeometriaAlgebraica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6442/6518] Ran CanonBase9.GeometriaAlgebraica:irArts
+warning: CanonBase9\GeometriaAlgebraica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\GeometriaAlgebraica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6443/6518] Replayed CanonBase9.GeometriaCanonica
+warning: CanonBase9\GeometriaCanonica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\GeometriaCanonica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9/GeometriaCanonica.lean:40:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+ÔÜá [6444/6518] Ran CanonBase9.GeometriaCanonica:irArts
+warning: CanonBase9\GeometriaCanonica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\GeometriaCanonica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6445/6518] Replayed CanonBase9.Logica
+warning: CanonBase9\Logica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Logica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6446/6518] Ran CanonBase9.Logica:irArts
+warning: CanonBase9\Logica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Logica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6447/6518] Replayed CanonBase9.LogicaOctavas
+warning: CanonBase9\LogicaOctavas.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\LogicaOctavas.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6448/6518] Ran CanonBase9.LogicaOctavas:irArts
+warning: CanonBase9\LogicaOctavas.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\LogicaOctavas.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6449/6518] Replayed CanonBase9.MachineLearning
+warning: CanonBase9\MachineLearning.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MachineLearning.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6450/6518] Ran CanonBase9.MachineLearning:irArts
+warning: CanonBase9\MachineLearning.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MachineLearning.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6451/6518] Replayed CanonBase9.MecanicaCuantica
+warning: CanonBase9\MecanicaCuantica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MecanicaCuantica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6452/6518] Ran CanonBase9.MecanicaCuantica:irArts
+warning: CanonBase9\MecanicaCuantica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MecanicaCuantica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6453/6518] Replayed CanonBase9.MetodoResolucion
+warning: CanonBase9\MetodoResolucion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MetodoResolucion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6454/6518] Ran CanonBase9.MetodoResolucion:irArts
+warning: CanonBase9\MetodoResolucion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MetodoResolucion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6455/6518] Replayed CanonBase9.Numero
+warning: CanonBase9\Numero.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Numero.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6456/6518] Ran CanonBase9.Numero:irArts
+warning: CanonBase9\Numero.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Numero.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6457/6518] Replayed CanonBase9.Operaciones
+warning: CanonBase9\Operaciones.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Operaciones.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6458/6518] Ran CanonBase9.Operaciones:irArts
+warning: CanonBase9\Operaciones.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Operaciones.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6459/6518] Replayed CanonBase9.Optimizacion
+warning: CanonBase9\Optimizacion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Optimizacion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6460/6518] Ran CanonBase9.Optimizacion:irArts
+warning: CanonBase9\Optimizacion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Optimizacion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6461/6518] Replayed CanonBase9.OsciladorHelicoidal
+warning: CanonBase9\OsciladorHelicoidal.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\OsciladorHelicoidal.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6462/6518] Ran CanonBase9.OsciladorHelicoidal:irArts
+warning: CanonBase9\OsciladorHelicoidal.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\OsciladorHelicoidal.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6463/6518] Replayed CanonBase9.Quimica
+warning: CanonBase9\Quimica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Quimica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6464/6518] Ran CanonBase9.Quimica:irArts
+warning: CanonBase9\Quimica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Quimica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6465/6518] Replayed CanonBase9.Probabilidad
+warning: CanonBase9\Probabilidad.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Probabilidad.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6466/6518] Ran CanonBase9.Probabilidad:irArts
+warning: CanonBase9\Probabilidad.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Probabilidad.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6467/6518] Replayed CanonBase9.ProcesamientoSenales
+warning: CanonBase9\ProcesamientoSenales.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\ProcesamientoSenales.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6468/6518] Ran CanonBase9.ProcesamientoSenales:irArts
+warning: CanonBase9\ProcesamientoSenales.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\ProcesamientoSenales.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6469/6518] Replayed CanonBase9.Proyeccion
+warning: CanonBase9\Proyeccion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Proyeccion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6470/6518] Ran CanonBase9.Proyeccion:irArts
+warning: CanonBase9\Proyeccion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Proyeccion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6471/6518] Replayed CanonBase9.RaicesCanonicas
+warning: CanonBase9\RaicesCanonicas.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\RaicesCanonicas.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6472/6518] Ran CanonBase9.RaicesCanonicas:irArts
+warning: CanonBase9\RaicesCanonicas.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\RaicesCanonicas.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6473/6518] Replayed CanonBase9.Relatividad
+warning: CanonBase9\Relatividad.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Relatividad.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6474/6518] Ran CanonBase9.Relatividad:irArts
+warning: CanonBase9\Relatividad.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Relatividad.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6475/6518] Replayed CanonBase9.ResistenciaMateriales
+warning: CanonBase9\ResistenciaMateriales.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\ResistenciaMateriales.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6476/6518] Ran CanonBase9.ResistenciaMateriales:irArts
+warning: CanonBase9\ResistenciaMateriales.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\ResistenciaMateriales.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6477/6518] Replayed CanonBase9.Robotica
+warning: CanonBase9\Robotica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Robotica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9/Robotica.lean:38:39: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CanonBase9/Robotica.lean:41:8: This simp argument is unused:
+  hL
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ÔÜá [6478/6518] Ran CanonBase9.Robotica:irArts
+warning: CanonBase9\Robotica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Robotica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6479/6518] Replayed CanonBase9.Series
+warning: CanonBase9\Series.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Series.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6480/6518] Ran CanonBase9.Series:irArts
+warning: CanonBase9\Series.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Series.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6481/6518] Replayed CanonBase9.Telecomunicaciones
+warning: CanonBase9\Telecomunicaciones.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Telecomunicaciones.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6482/6518] Ran CanonBase9.Telecomunicaciones:irArts
+warning: CanonBase9\Telecomunicaciones.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Telecomunicaciones.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6483/6518] Replayed CanonBase9.TeoriaCategorias
+warning: CanonBase9\TeoriaCategorias.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaCategorias.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6484/6518] Ran CanonBase9.TeoriaCategorias:irArts
+warning: CanonBase9\TeoriaCategorias.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaCategorias.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6485/6518] Replayed CanonBase9.TeoriaInformacion
+warning: CanonBase9\TeoriaInformacion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaInformacion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6486/6518] Ran CanonBase9.TeoriaInformacion:irArts
+warning: CanonBase9\TeoriaInformacion.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaInformacion.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6487/6518] Replayed CanonBase9.TeoriaKnots
+warning: CanonBase9\TeoriaKnots.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaKnots.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6488/6518] Ran CanonBase9.TeoriaKnots:irArts
+warning: CanonBase9\TeoriaKnots.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaKnots.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6489/6518] Replayed CanonBase9.TeoriaMedida
+warning: CanonBase9\TeoriaMedida.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaMedida.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6490/6518] Ran CanonBase9.TeoriaMedida:irArts
+warning: CanonBase9\TeoriaMedida.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaMedida.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6491/6518] Replayed CanonBase9.TeoriaPruebas
+warning: CanonBase9\TeoriaPruebas.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaPruebas.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6492/6518] Ran CanonBase9.TeoriaPruebas:irArts
+warning: CanonBase9\TeoriaPruebas.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaPruebas.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6493/6518] Replayed CanonBase9.TeoriaRepresentaciones
+warning: CanonBase9\TeoriaRepresentaciones.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaRepresentaciones.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6494/6518] Ran CanonBase9.TeoriaRepresentaciones:irArts
+warning: CanonBase9\TeoriaRepresentaciones.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TeoriaRepresentaciones.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6495/6518] Replayed CanonBase9.Termodinamica
+warning: CanonBase9\Termodinamica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Termodinamica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6496/6518] Ran CanonBase9.Termodinamica:irArts
+warning: CanonBase9\Termodinamica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Termodinamica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6497/6518] Replayed CanonBase9.TiempoHelicoidal
+warning: CanonBase9\TiempoHelicoidal.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TiempoHelicoidal.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6498/6518] Ran CanonBase9.TiempoHelicoidal:irArts
+warning: CanonBase9\TiempoHelicoidal.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TiempoHelicoidal.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6499/6518] Replayed CanonBase9.Topologia
+warning: CanonBase9\Topologia.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Topologia.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6500/6518] Ran CanonBase9.Topologia:irArts
+warning: CanonBase9\Topologia.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Topologia.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6501/6518] Replayed CanonBase9.TratadoAritmetica
+warning: CanonBase9\TratadoAritmetica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TratadoAritmetica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6502/6518] Ran CanonBase9.TratadoAritmetica:irArts
+warning: CanonBase9\TratadoAritmetica.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\TratadoAritmetica.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6503/6518] Replayed CanonBase9.Trigonometria
+warning: CanonBase9\Trigonometria.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Trigonometria.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6504/6518] Ran CanonBase9.Trigonometria:irArts
+warning: CanonBase9\Trigonometria.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Trigonometria.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6505/6518] Replayed CanonBase9.Vectores
+warning: CanonBase9\Vectores.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Vectores.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6506/6518] Ran CanonBase9.Vectores:irArts
+warning: CanonBase9\Vectores.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\Vectores.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6507/6518] Replayed CanonBase9.CuraduriaAlto
+warning: CanonBase9\CuraduriaAlto.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\CuraduriaAlto.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6508/6518] Ran CanonBase9.CuraduriaAlto:irArts
+warning: CanonBase9\CuraduriaAlto.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\CuraduriaAlto.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6509/6518] Replayed CanonBase9.MilenioBSD
+warning: CanonBase9\MilenioBSD.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MilenioBSD.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6510/6518] Ran CanonBase9.MilenioBSD:irArts
+warning: CanonBase9\MilenioBSD.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MilenioBSD.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6511/6518] Replayed CanonBase9.MilenioHodge
+warning: CanonBase9\MilenioHodge.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MilenioHodge.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6512/6518] Ran CanonBase9.MilenioHodge:irArts
+warning: CanonBase9\MilenioHodge.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MilenioHodge.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6513/6518] Ran CanonBase9.MilenioPoincare:irArts
+warning: CanonBase9\MilenioPoincare.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MilenioPoincare.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6514/6518] Ran CanonBase9.MilenioRiemann:irArts
+warning: CanonBase9\MilenioRiemann.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MilenioRiemann.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ÔÜá [6515/6518] Ran CanonBase9.MilenioNavierStokes:irArts
+warning: CanonBase9\MilenioNavierStokes.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CanonBase9\MilenioNavierStokes.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (6518 jobs).
+
+=== HASHES SHA-256 ===
+
+592C58B0B08A7D90FB291F6B8B02F4930153DC6C0FDF26F780662918B027A152 CanonBase9.lean                        
+958492B192B508214E7C608AE156640DE4D637045F44DF454C96BDD9D81FE225 CanonBase9\AlgebraAbstracta.lean       
+E2EA286D649913CEE08D28AED82E459838515F71334B5FF38C88048E2CCAB183 CanonBase9\AlgebraHelicoidal.lean      
+5A68F971C09B16481605F260913C342874B0ED3B3307DCABD3AECC22E781CA9D CanonBase9\AlgebraLineal.lean          
+0BC30AD05790F44308FBC5CC4B0ACF8BF78E79996E522EEF39B9FB028859AB65 CanonBase9\Algoritmos.lean             
+4FB35C7DF6DDF8C79D8A88D935962E4E78C5C8FF0D5E79D365BE64704DF64B3A CanonBase9\AnalisisComplejo.lean       
+65F0849713AE4E161914E02312FC6FEC5E94751EC2C309EA408DB4DF6CDB1049 CanonBase9\Audio.lean                  
+3ADDE7D57A22B8AD28A5847564F214A5AB58618DE41537A9B605550CB22D7E2B CanonBase9\Automatizacion.lean         
+BE0ED7558E9A32D15CD9B95D07A3E15A1F072BA9AE284AC38BBE2E97AD21882C CanonBase9\Basic.lean                  
+8CD2D8DAC4672CE503A2503CAAB524A736AEE019280C22894604FBD584C9CA4A CanonBase9\Calculo.lean                
+4579B814BCD398166318C277537641F41BBB726FC2F552A21F17913990ECD229 CanonBase9\CodecAudio.lean             
+A1DD3B9061DFDB8A20F6DDF34C831D7A2A6073D4FBD61A9E758AD384BC71EBED CanonBase9\Colores.lean                
+EC7F47C23F6DB8A89090B14B47FD5F4FCF596A2541C7284CBF4B24C59E09F34F CanonBase9\ComputacionCuantica.lean    
+393F4459B98F0E0074809AD8100FF0EC9F29A2BD46C81379E6F5A44DE7BCBB5A CanonBase9\ConjeturaABC.lean           
+71989A27DA7DE5140534035F7309243B63D4CA012BE4A740DFF66727CE278631 CanonBase9\ControlAutomatico.lean      
+410C7E0B0F699F6A978C004F12FEBAA0745A22BC21165AFDE2F93F09BDFE7BA9 CanonBase9\CorredorSolitario.lean      
+509487AD4AF3AA5738AC93E06647977998CCD00640ACB6C106994BFF4A581A4F CanonBase9\Cosmologia.lean             
+B86CFF3253884311180AA4BB00F66B2FC0CD4E30848E6EF0AE1DA695724EBA3F CanonBase9\Criptografia.lean           
+F8383E8EB0B142E447ADE402E7CA37F80BD5CE8F2A0F30E0A4E14638ADB474CE CanonBase9\CuadraturaCirculo.lean      
+A85AEE895C417F942642EAAC574DF59B3F5E5233AB59A867C8C9956443B32881 CanonBase9\Cuantica.lean               
+B19C9FD39C5FFD14ECEE8132FFB2A802501342661C9FA3633A0DC54AF42344A6 CanonBase9\CuraduriaAlto.lean          
+2E3625A329ED571C7332D9F336AE2CC94E7A9792BC115C9A5E7BC0314103BE1F CanonBase9\DinamicaFluidos.lean        
+59F20451CA0926280E7EB024E818F74EE524CD846D2749628B27453E2CF2911D CanonBase9\Dualidad.lean               
+78CFE57200A8146226966C0CE12AD336E1238CB005C25EA81BE06F7650DB659C CanonBase9\DuplicacionCubo.lean        
+D412FB39B37EF50F843748C07242889842A2856861BE3DE3617A928E1A812D0B CanonBase9\EcuacionesDiferenciales.lean
+E9A945A99CFA5CF21303F9AC82CFCD6ADB2516453112E903877FBDDBE45AE04E CanonBase9\EcuacionesParciales.lean    
+61FBF63309D247687ACA7C66F8516CF0A9043DDF3A4504760AB1BC158FC94359 CanonBase9\Egipto.lean                 
+62FA5E8201D37979B52D6839E24D6C6F9CEA1DD1A550C72379F482FCE870A9B9 CanonBase9\Electromagnetismo.lean      
+471E002725991B96816E3AF126058C79BB34CB7E76D16FCDFD79F562533319EC CanonBase9\Electronica.lean            
+F7AB1815B40DEF12CB0B0E7D72101208F789A9425922B9DE7B262CD364594F19 CanonBase9\Energia.lean                
+0378CA5B159AEFA0DE15CB627EE759B964BC61286B8010D00D7A184AE7CED7E6 CanonBase9\Estadistica.lean            
+0AA9B3B054FEEDEC251EBFFBA72B44A6C8984128B11E0B52DF92ADE3B76A123F CanonBase9\Fibonacci.lean              
+C28079A6FADBBFD03595971D5E2C946DCC61B212D07DCC1BB6CC285338F8844D CanonBase9\Finanzas.lean               
+32387EC8806381A2AF3BDAF4B22E6393CD37BB728EF8BEF8ED6F42C6F0600BD8 CanonBase9\Fisica.lean                 
+6C4ACB757AF2DB77D1F4D8DF8A57366DED8589918829C2E25E97A6C6F2E9483D CanonBase9\Frecuencia.lean             
+78B9B6FCAD808D950534F2F0794BF66B037FBD8A51477EAEC9B10C5242CE0187 CanonBase9\Geofisica.lean              
+F150856601992F6713502066430C0D86F946B24559FE97B661436630EEA2F232 CanonBase9\Geometria.lean              
+AB614EF11FB3750B846EBF1254452189B1F5C249B10C5F1375974590EC7C1B05 CanonBase9\GeometriaAlgebraica.lean    
+D1601525F2DE2CD865C2C78B8BC0673B26FE7582A7906F4CCC4D4E79FD68413C CanonBase9\GeometriaCanonica.lean      
+C04B9EB86E9DEBEB66050ECA4698C8B2A5B719B98B9A449B3AA0740676D5F78D CanonBase9\Grafo.lean                  
+F75323100FD41260C65A934FD26B323DC6004E71070836E63EF61FA5C3C15DCA CanonBase9\GrafoCanon.lean             
+E923FD6B48A9DB7C71CFD0739E52B78F7E0C4037744998949DDD3968793EE9B1 CanonBase9\Logica.lean                 
+ABC3747FE668AC47DB7D4408AE94B9C6C79960A6D738494E1D073C45BAAB0B81 CanonBase9\LogicaOctavas.lean          
+B306A57A4D5E69DE10612CE6EF3EE3BAFBD08BD6ACA26E00800537A69BC638AD CanonBase9\MachineLearning.lean        
+66E486B2B8B12285D9506CD94D6DCFC873FC5A785C0AE230A109F53C2233F0EA CanonBase9\MecanicaCuantica.lean       
+A076EE13852C874F49D370FDFA7B518A994D4372F6E7A8BF4A82C62C3FF5CA5E CanonBase9\MetodoResolucion.lean       
+E9008B8043FD6AAEE20AF9DD184C23642D45C7B33194F91CA4B440D98718E1AA CanonBase9\MilenioBSD.lean             
+E196E05F5B94097AAAD8281FC621BF4C6F34489973815C60BD1D8EBF84C39129 CanonBase9\MilenioHodge.lean           
+942813DA28878C0C7889F3BBF6F6F6C5D2E29C80741BA353EF30B4F0DAB5555F CanonBase9\MilenioNavierStokes.lean    
+D20E4F9B3A4D91442DFA7038CCE60D39CBB6D3214E4551BBE23AAAE1DD94F06B CanonBase9\MilenioPoincare.lean        
+7538F0377F7F77FBDA3E5412ED6736BF71806869F2BDF781275EA93C402332D0 CanonBase9\MilenioPvsNP.lean           
+8A50CD278DD95B2856B625FC9A4725F829B1DFA9DBFFDD57C2C0CA423A7B72F0 CanonBase9\MilenioRiemann.lean         
+5F714E6F89BB0E596186267DD97314EE314B0ED7027A224B1B2E6F2425A50778 CanonBase9\MilenioYangMills.lean       
+0CE0515A58605804DF906FFFC1C33F44CD9260C712C5B2F9A5BAFE9939465662 CanonBase9\MLBase9.lean                
+668FB6D2745460C0B5C7FA0EB33E1519A51CF0F5FD048F80C8A0D3E9714191A6 CanonBase9\Numero.lean                 
+85A31AE3A57EF67065F22F6AD914C1ABBC045F3AC0788A57884B92CD2CC3DA84 CanonBase9\Operaciones.lean            
+E6EEF13B4CB45AC94C9C4796468A123948E9AB555CB5F206CDECABA37BF8A476 CanonBase9\Optimizacion.lean           
+B96189A39F5BF63C19855CDC602EF2ED537C77B4A883B05956B6CDDE1C7ACCB3 CanonBase9\OsciladorHelicoidal.lean    
+C52C14645620072EC28F252B37B0CF2D7A994850C02085260DA88252C7A6158C CanonBase9\Probabilidad.lean           
+C2DCC5FB993995CFD322084D0094076DCE8FF6E80FFBF490A79EDF00C61BB38A CanonBase9\ProcesamientoSenales.lean   
+86A661C806EBD7DB9985DA04F56340EC639D6D4B0BB5A7F3B02EB1A100BE0439 CanonBase9\Proyeccion.lean             
+579E3A48F56D5A5049EFD552FC3AAB14E5A04A758CF4680D457CA431BC14C3E6 CanonBase9\Quimica.lean                
+BA1E2506A9BDC27448B5449BC3546E3B103DD8EBAA30C1D6FE57EA8F30D6C76A CanonBase9\RaicesCanonicas.lean        
+6AA89F58FA55FBAE728328958FEE6A9B28022B8190E33418C0589EDA82C73EA3 CanonBase9\Relatividad.lean            
+3460E1842D679D86D7E3DA28BBE6305E83B372D66A63DE86FE24EC3FAFE06DCF CanonBase9\ResistenciaMateriales.lean  
+70F25F34D598A52A9BAF232B17985650F413263F61633BC0C84EFC229FFAB370 CanonBase9\Robotica.lean               
+63B79569E2527F396932DCAE83F05132F5AB75A8F12E704F7DB94A43AEAEAC61 CanonBase9\Series.lean                 
+F355D8AF7C4E80533A096D409D9AFEC199B90B6F75A61E589FA2CB16BC26B674 CanonBase9\Telecomunicaciones.lean     
+2692D88DD7BB9323DCA2605A29084D17C16F92D59B7EB442BF48F0643071B09C CanonBase9\TensorTorsion.lean          
+8DECC797A3BEB38A65CADE55ED83F0277318F035F46B9068A8DA59141C2B97E4 CanonBase9\TeoriaCategorias.lean       
+B0C44B87F4801AE77977C19BF6675E77E86A2081E52ADD22A552D9C935D1A332 CanonBase9\TeoriaInformacion.lean      
+0CE9A6F792190C89B214B9509800D21EA7F41750B3309A87683A8ED2A581D678 CanonBase9\TeoriaKnots.lean            
+EEB2A3A6078510F35A3EE8CC1C047FE825510F5BF4D5E24F9BA5D9DF318725F9 CanonBase9\TeoriaMedida.lean           
+3C87429D1DB40DBFB39EEFAD7D2AA8412A7D8EF2B53193DF6CA3C872BF0B8ACE CanonBase9\TeoriaNumeros.lean          
+A553B15B09ADB58A5F6CEB424EA6D4FD5A2CF72E43EAF20DF4C80732D46DAE85 CanonBase9\TeoriaPruebas.lean          
+41E406A559C15DB08DE79625BEE85C48B1D3614E508211AC5FFB5A5E717C8162 CanonBase9\TeoriaRepresentaciones.lean 
+990B7DAC550C3E69816CB8BDD7EF7B6577AAF1813963295534CFECD58AA0A13A CanonBase9\Termodinamica.lean          
+B5D3F971FEB6F7B8590CE80759027DE28AC531780F25166F5A8821B792C0B9C5 CanonBase9\TiempoHelicoidal.lean       
+D58B9686E9A473052D41F9D01B28AC5548239AD08A21F8A848F234B2612ECAF8 CanonBase9\Topologia.lean              
+D0D694718B0CAFAF561AA95E4A999EB39D161FD0D61B2D8D60A621BAA086D7DD CanonBase9\TratadoAritmetica.lean      
+46B249B4433134F1C6D918C6A5469A6B6DE2C0E1B7DA8A17FF426727BB380E33 CanonBase9\Trigonometria.lean          
+13DD42DB8BA685A44D105E50E4D9A4033B67458B3527710F8678DD7498B80502 CanonBase9\TriseccionAngulo.lean       
+BA5085EA4891F12BCCBBE0362094EC1BF2BA64BCAFB1CF49BCC0EDE607C34CFA CanonBase9\Vectores.lean               
+5630C93C6576A7C75B79A41867C04B59C10E5C36A9FCF9446C1D17C7B820B2C4 CanonBase9\VelocidadLuz.lean           
+
+
